@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+
+  --bg: #05070f;
+  --bg-deep: #04060c;
+  --surface: #0a1120;
+  --surface-2: #0d1626;
+  --surface-3: #111c30;
+
+  --ink: #f5f7ff;
+  --ink-soft: #c6d0e4;
+  --muted: #93a0ba;
+  --muted-strong: #aab7d0;
+
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.17);
+
+  --blue: #5b9cff;
+  --blue-deep: #2f6bff;
+  --violet: #a37bff;
+  --cyan: #5bd6ff;
+
+  --accent: #5b9cff;
+  --accent-strong: #86b7ff;
+  --accent-soft: rgba(91, 156, 255, 0.14);
+  --accent-contrast: #ffffff;
+
+  --gradient: linear-gradient(112deg, #6aa8ff 0%, #9b7bff 58%, #c48cff 100%);
+  --gradient-soft: linear-gradient(
+    120deg,
+    rgba(91, 156, 255, 0.2),
+    rgba(155, 123, 255, 0.16)
+  );
+  --hairline: linear-gradient(
+    90deg,
+    transparent,
+    rgba(91, 156, 255, 0.5),
+    rgba(155, 123, 255, 0.5),
+    transparent
+  );
+
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.48);
+  --shadow-soft: 0 16px 44px rgba(0, 0, 0, 0.32);
+  --glow-blue: 0 0 60px rgba(91, 156, 255, 0.22);
+
+  --radius-sm: 12px;
+  --radius: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 34px;
+
+  --max-width: 1240px;
+  --header-height: 76px;
+
+  --font-display: 'Sora Variable', 'Sora', ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --step--1: clamp(0.78rem, 0.76rem + 0.1vw, 0.86rem);
+  --step-0: clamp(0.98rem, 0.94rem + 0.18vw, 1.06rem);
+  --step-1: clamp(1.1rem, 1.02rem + 0.38vw, 1.28rem);
+  --step-2: clamp(1.35rem, 1.16rem + 0.85vw, 1.85rem);
+  --step-3: clamp(1.75rem, 1.35rem + 1.7vw, 2.75rem);
+  --step-4: clamp(2.3rem, 1.6rem + 3vw, 4.2rem);
+  --step-5: clamp(2.9rem, 1.8rem + 4.6vw, 5.6rem);
+}

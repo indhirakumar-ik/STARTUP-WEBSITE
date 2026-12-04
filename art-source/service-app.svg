@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title desc">
+    <title id="title">Application device concept</title>
+    <desc id="desc">A smartphone and tablet showing abstract application interface blocks, lit by violet and electric blue light in a dark studio.</desc>
+    
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04070e"/>
+      <stop offset="0.55" stop-color="#070d1a"/>
+      <stop offset="1" stop-color="#0a1121"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3f7cff" stop-opacity="0.58"/>
+      <stop offset="0.55" stop-color="#2f63ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2f63ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9a7bff" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#7c5cff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#52d8ff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#52d8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b9cff"/>
+      <stop offset="1" stop-color="#9a7bff"/>
+    </linearGradient>
+    <linearGradient id="accentSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8c8ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#9a7bff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f9ff"/>
+      <stop offset="1" stop-color="#dce5f5"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1426"/>
+      <stop offset="1" stop-color="#111b31"/>
+    </linearGradient>
+    <linearGradient id="screenAlt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101a30"/>
+      <stop offset="1" stop-color="#080e1c"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f65ff"/>
+      <stop offset="0.48" stop-color="#5b9cff"/>
+      <stop offset="1" stop-color="#a87cff"/>
+    </linearGradient>
+    <linearGradient id="artDeep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#122f77"/>
+      <stop offset="0.55" stop-color="#284cae"/>
+      <stop offset="1" stop-color="#6e50c8"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3a58"/>
+      <stop offset="0.35" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#1b2740"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.36"/>
+    </filter>
+    <filter id="blur48" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="blur22" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.055"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#9ab6ea" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+    
+    <rect width="1200" height="900" fill="url(#bg)"/>
+    <ellipse cx="820" cy="210" rx="520" ry="330" fill="url(#glowViolet)" filter="url(#blur48)"/>
+    <ellipse cx="300" cy="680" rx="440" ry="300" fill="url(#glowCyan)" filter="url(#blur48)"/>
+    <rect width="1200" height="900" fill="url(#grid)"/>
+    <rect width="1200" height="900" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="1200" height="1" fill="#ffffff" fill-opacity="0.09"/>
+    <rect width="1200" height="900" filter="url(#grain)" opacity="0.7"/>
+  
+    
+    <g transform="translate(505 205) rotate(4)" filter="url(#shadow)">
+      <rect width="550" height="430" rx="30" fill="url(#metal)" stroke="#7c91b6" stroke-opacity="0.5" stroke-width="1.2"/>
+      <rect x="10" y="12" width="530" height="406" rx="22" fill="url(#screen)"/>
+      <clipPath id="tablet-3-clip"><rect x="10" y="12" width="530" height="406" rx="22"/></clipPath>
+      <g clip-path="url(#tablet-3-clip)">
+        <g transform="translate(34 40)">
+          <circle cx="10" cy="10" r="9" fill="url(#accent)"/>
+          <rect x="30" y="7" width="80" height="6" rx="99" fill="#ffffff" fill-opacity="0.5"/>
+          <rect x="370" y="7" width="48" height="6" rx="99" fill="#ffffff" fill-opacity="0.22"/>
+          <rect x="430" y="7" width="48" height="6" rx="99" fill="#ffffff" fill-opacity="0.22"/>
+          <rect x="0" y="46" width="165" height="12" rx="4" fill="#ffffff" fill-opacity="0.75"/>
+          <rect x="0" y="66" width="121" height="5" rx="99" fill="#ffffff" fill-opacity="0.25"/>
+          
+            <g transform="translate(0 100)">
+              <rect width="209" height="111.8" rx="14" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+              <rect x="16" y="16" width="66" height="38.699999999999996" rx="8" fill="url(#art)" fill-opacity="0.9"/>
+              <rect x="16" y="73.10000000000001" width="99" height="5" rx="99" fill="#ffffff" fill-opacity="0.42"/>
+              <rect x="16" y="86" width="66" height="4" rx="99" fill="#ffffff" fill-opacity="0.2"/>
+            </g>
+            <g transform="translate(231 100)">
+              <rect width="209" height="111.8" rx="14" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+              <rect x="16" y="16" width="66" height="38.699999999999996" rx="8" fill="url(#art)" fill-opacity="0.78"/>
+              <rect x="16" y="73.10000000000001" width="99" height="5" rx="99" fill="#ffffff" fill-opacity="0.42"/>
+              <rect x="16" y="86" width="66" height="4" rx="99" fill="#ffffff" fill-opacity="0.2"/>
+            </g>
+            <g transform="translate(0 237.6)">
+              <rect width="209" height="111.8" rx="14" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+              <rect x="16" y="16" width="66" height="38.699999999999996" rx="8" fill="url(#art)" fill-opacity="0.66"/>
+              <rect x="16" y="73.10000000000001" width="99" height="5" rx="99" fill="#ffffff" fill-opacity="0.42"/>
+              <rect x="16" y="86" width="66" height="4" rx="99" fill="#ffffff" fill-opacity="0.2"/>
+            </g>
+            <g transform="translate(231 237.6)">
+              <rect width="209" height="111.8" rx="14" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.08"/>
+              <rect x="16" y="16" width="66" height="38.699999999999996" rx="8" fill="url(#art)" fill-opacity="0.54"/>
+              <rect x="16" y="73.10000000000001" width="99" height="5" rx="99" fill="#ffffff" fill-opacity="0.42"/>
+              <rect x="16" y="86" width="66" height="4" rx="99" fill="#ffffff" fill-opacity="0.2"/>
+            </g>
+        </g>
+      </g>
+      <rect x="0.6" y="0.6" width="548.8" height="428.8" rx="30" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+    </g>
+  
+    
+    <g transform="translate(225 250) rotate(-6)" filter="url(#shadow)">
+      <rect width="300" height="612" rx="48" fill="url(#metal)" stroke="#7c91b6" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="7" y="10" width="286" height="592" rx="39" fill="url(#screenAlt)"/>
+      <clipPath id="phone-4-clip"><rect x="7" y="10" width="286" height="592" rx="39"/></clipPath>
+      <g clip-path="url(#phone-4-clip)">
+    <g transform="translate(20 54)">
+      <rect x="0" y="0" width="84.00000000000001" height="9" rx="4" fill="#ffffff" fill-opacity="0.72"/>
+      <rect x="0" y="18" width="120" height="6" rx="99" fill="#ffffff" fill-opacity="0.26"/>
+      <circle cx="252" cy="10" r="14" fill="#9a7bff" fill-opacity="0.85"/>
+      <rect x="0" y="48" width="260" height="171.36" rx="18" fill="url(#artDeep)"/>
+      <circle cx="197.6" cy="48.96" r="39" fill="#ffffff" fill-opacity="0.2"/>
+      <rect x="18" y="122.4" width="130" height="8" rx="4" fill="#ffffff" fill-opacity="0.75"/>
+      <rect x="18" y="138.4" width="88.4" height="5" rx="99" fill="#ffffff" fill-opacity="0.35"/>
+      
+        <g transform="translate(0 195.84)">
+          <rect width="260" height="50" rx="13" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.07"/>
+          <circle cx="22" cy="25" r="12" fill="#9a7bff" fill-opacity="0.85"/>
+          <rect x="44" y="17" width="109.2" height="6" rx="99" fill="#ffffff" fill-opacity="0.5"/>
+          <rect x="44" y="30" width="72.80000000000001" height="4" rx="99" fill="#ffffff" fill-opacity="0.22"/>
+          <circle cx="238" cy="25" r="3" fill="#ffffff" fill-opacity="0.4"/>
+        </g>
+        <g transform="translate(0 257.84000000000003)">
+          <rect width="260" height="50" rx="13" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.07"/>
+          <circle cx="22" cy="25" r="12" fill="#9a7bff" fill-opacity="0.6699999999999999"/>
+          <rect x="44" y="17" width="109.2" height="6" rx="99" fill="#ffffff" fill-opacity="0.5"/>
+          <rect x="44" y="30" width="72.80000000000001" height="4" rx="99" fill="#ffffff" fill-opacity="0.22"/>
+          <circle cx="238" cy="25" r="3" fill="#ffffff" fill-opacity="0.4"/>
+        </g>
+        <g transform="translate(0 319.84000000000003)">
+          <rect width="260" height="50" rx="13" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.07"/>
+          <circle cx="22" cy="25" r="12" fill="#9a7bff" fill-opacity="0.49"/>
+          <rect x="44" y="17" width="109.2" height="6" rx="99" fill="#ffffff" fill-opacity="0.5"/>
+          <rect x="44" y="30" width="72.80000000000001" height="4" rx="99" fill="#ffffff" fill-opacity="0.22"/>
+          <circle cx="238" cy="25" r="3" fill="#ffffff" fill-opacity="0.4"/>
+        </g>
+      <rect x="0" y="500" width="260" height="44" rx="22" fill="#070d19" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle cx="52" cy="522" r="5" fill="#9a7bff"/>
+      <circle cx="111.8" cy="522" r="4" fill="#ffffff" fill-opacity="0.28"/>
+      <circle cx="171.6" cy="522" r="4" fill="#ffffff" fill-opacity="0.28"/>
+      <circle cx="223.6" cy="522" r="4" fill="#ffffff" fill-opacity="0.28"/>
+    </g>
+  </g>
+      <rect x="111" y="18" width="78" height="7" rx="3.5" fill="#03060c"/>
+      <rect x="296" y="195.84" width="2.4" height="55.08" rx="1.2" fill="#4b5d7d"/>
+      <rect x="1.6" y="183.6" width="2.4" height="42.84" rx="1.2" fill="#4b5d7d"/>
+      <rect x="0.6" y="0.6" width="298.8" height="610.8" rx="48" fill="none" stroke="#ffffff" stroke-opacity="0.18"/>
+    </g>
+  
+    
+    <g transform="translate(795 690) rotate(-3)" filter="url(#softShadow)">
+      <rect width="218" height="54" rx="27" fill="#0b1424" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="10" y="19" width="16" height="16" rx="5" fill="url(#accent)"/>
+      <rect x="34" y="19" width="61.040000000000006" height="5" rx="99" fill="#ffffff" fill-opacity="0.4"/>
+      <rect x="34" y="29" width="91.56" height="4" rx="99" fill="#ffffff" fill-opacity="0.18"/>
+      <circle cx="204" cy="27" r="3" fill="#5b9cff"/>
+    </g>
+  
+    
+    <g transform="translate(110 145) rotate(4)" filter="url(#softShadow)">
+      <rect width="210" height="54" rx="27" fill="#0b1424" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="10" y="19" width="16" height="16" rx="5" fill="url(#accent)"/>
+      <rect x="34" y="19" width="58.800000000000004" height="5" rx="99" fill="#ffffff" fill-opacity="0.4"/>
+      <rect x="34" y="29" width="88.2" height="4" rx="99" fill="#ffffff" fill-opacity="0.18"/>
+      <circle cx="196" cy="27" r="3" fill="#9a7bff"/>
+    </g>
+  
+  </svg>
