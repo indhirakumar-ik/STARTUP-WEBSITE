@@ -1,24 +1,24 @@
-import type { NavLink, Principle, ProcessStep, Service, WorkItem } from '../types/nepket'
+import type { NavLink, Principle, ProcessStep, Service, WorkItem } from '../types/jepket'
 
 /**
  * EDITABLE CONTENT
  * ----------------
  * The contact address below is deliberately a reserved `.example` address.
- * Replace it with the real NEPKET inbox before launch.
+ * Replace it with the real JEPKET inbox before launch.
  */
 export const site = {
-  name: 'NEPKET',
+  name: 'JEPKET',
   eyebrow: 'Software studio for web, apps, SaaS & growth',
   headline: {
     before: 'Digital products, designed to ',
     accent: 'move business forward.',
   },
   summary:
-    'NEPKET designs and builds websites, applications, and SaaS products — with digital marketing that helps the right people find them.',
+    'JEPKET designs and builds websites, applications, and SaaS products — with digital marketing that helps the right people find them.',
   supporting: 'One team, from first sketch to shipped product.',
-  email: 'hello@nepket.example',
-  emailNote: 'Demo contact address. Replace it in src/data/nepket.ts.',
-  emailSubject: 'Project enquiry for NEPKET',
+  email: 'hello@jepket.example',
+  emailNote: 'Demo contact address. Replace it in src/data/jepket.ts.',
+  emailSubject: 'Project enquiry for JEPKET',
   nav: [
     { label: 'Services', href: '#services' },
     { label: 'Work', href: '#work' },
@@ -195,7 +195,7 @@ export const legalContent = {
   privacy: {
     title: 'Privacy',
     intro:
-      'This is a starter privacy notice for the NEPKET website. Replace it with reviewed legal copy before launch.',
+      'This is a starter privacy notice for the JEPKET website. Replace it with reviewed legal copy before launch.',
     sections: [
       {
         heading: 'What this website collects',
@@ -207,7 +207,7 @@ export const legalContent = {
       {
         heading: 'Email correspondence',
         body: [
-          'If you choose to email NEPKET, the information you include in your message is received by the recipient and used to respond to your enquiry.',
+          'If you choose to email JEPKET, the information you include in your message is received by the recipient and used to respond to your enquiry.',
           'The demo address shown on this site is a placeholder and is not a live inbox.',
         ],
       },
@@ -220,7 +220,7 @@ export const legalContent = {
       {
         heading: 'Your choices',
         body: [
-          'You can ask about the information you have sent by contacting NEPKET at the address published on the site once it is configured.',
+          'You can ask about the information you have sent by contacting JEPKET at the address published on the site once it is configured.',
           'This starter page does not create a legal obligation on its own; it is a place to put reviewed policy text.',
         ],
       },
@@ -229,19 +229,19 @@ export const legalContent = {
   terms: {
     title: 'Terms',
     intro:
-      'These are starter website terms for NEPKET. Replace them with reviewed legal copy before launch.',
+      'These are starter website terms for JEPKET. Replace them with reviewed legal copy before launch.',
     sections: [
       {
         heading: 'Using this website',
         body: [
-          'The content on this website is provided for general information about NEPKET and its services.',
+          'The content on this website is provided for general information about JEPKET and its services.',
           'You agree not to misuse the website or attempt to interfere with its normal operation.',
         ],
       },
       {
         heading: 'Content and intellectual property',
         body: [
-          'Unless otherwise stated, the site design, copy, illustrations, and other materials are owned by or licensed to NEPKET.',
+          'Unless otherwise stated, the site design, copy, illustrations, and other materials are owned by or licensed to JEPKET.',
           'You may view the site for personal or business evaluation. You may not republish or sell its content without permission.',
         ],
       },
@@ -254,7 +254,7 @@ export const legalContent = {
       {
         heading: 'No warranties',
         body: [
-          'The website is provided as-is. NEPKET does not guarantee that the site will be uninterrupted, error-free, or suitable for a particular purpose.',
+          'The website is provided as-is. JEPKET does not guarantee that the site will be uninterrupted, error-free, or suitable for a particular purpose.',
           'These placeholder terms should be replaced with terms reviewed for the final business and jurisdiction.',
         ],
       },

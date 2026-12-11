@@ -1,4 +1,4 @@
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 
@@ -9,9 +9,9 @@ export default function About() {
         <Reveal>
           <SectionHeading
             id="about-title"
-            kicker="Why NEPKET"
+            kicker="Why JEPKET"
             title="One team, from first sketch to shipped product."
-            intro="NEPKET is a software studio built around a single product thread: strategy, interface design, engineering, and launch support stay connected from the start."
+            intro="JEPKET is a software studio built around a single product thread: strategy, interface design, engineering, and launch support stay connected from the start."
           />
         </Reveal>
 
@@ -20,7 +20,7 @@ export default function About() {
             <div className="about-statement">
               <p className="about-statement__text">
                 Most products lose momentum between the people who decide, the people who design,
-                and the people who build. NEPKET keeps those conversations in{' '}
+                and the people who build. JEPKET keeps those conversations in{' '}
                 <strong>one continuous thread</strong>, so the details survive all the way to
                 launch.
               </p>

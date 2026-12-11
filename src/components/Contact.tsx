@@ -1,4 +1,4 @@
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import { mailtoHref } from '../lib/paths'
 import Reveal from './Reveal'
 
@@ -15,10 +15,10 @@ export default function Contact() {
             <h2 id="contact-title">Have a product in mind?</h2>
             <p className="contact-panel__lead">
               Tell us what you are building, what is already in place, and what needs to move next.
-              We will reply with a clear view of how NEPKET can help.
+              We will reply with a clear view of how JEPKET can help.
             </p>
             <a className="btn btn-primary btn-lg" href={emailHref}>
-              Email NEPKET
+              Email JEPKET
               <span aria-hidden="true">↗</span>
             </a>
             <p className="contact-email">

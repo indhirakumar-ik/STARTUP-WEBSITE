@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
-import { site } from '../data/nepket'
-import type { WorkItem } from '../types/nepket'
+import { site } from '../data/jepket'
+import type { WorkItem } from '../types/jepket'
 import { withBase } from '../lib/paths'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
@@ -58,7 +58,7 @@ export default function Work() {
             id="work-title"
             kicker="Selected work"
             title="Concepts with a clear point of view."
-            intro="Illustrative product concepts that show how NEPKET approaches interface, system, and build. Each one is a sample, not a client engagement."
+            intro="Illustrative product concepts that show how JEPKET approaches interface, system, and build. Each one is a sample, not a client engagement."
           />
         </Reveal>
 

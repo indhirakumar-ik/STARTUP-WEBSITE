@@ -1,5 +1,5 @@
 import { useId } from 'react'
-import type { ProcessStep } from '../types/nepket'
+import type { ProcessStep } from '../types/jepket'
 
 interface ProcessVisualProps {
   variant: ProcessStep['visual']

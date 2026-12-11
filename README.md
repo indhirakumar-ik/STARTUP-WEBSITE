@@ -1,6 +1,6 @@
-# NEPKET — software studio website
+# JEPKET — software studio website
 
-A responsive, accessible marketing site for **NEPKET**, a software studio working across web,
+A responsive, accessible marketing site for **JEPKET**, a software studio working across web,
 applications, SaaS, and digital marketing. Built with Vite, React, and TypeScript.
 
 The site uses a dark navy base with electric blue and violet accents, Sora for display type and
@@ -37,9 +37,9 @@ npm run preview  # serve the production build locally
 
 Most public copy lives in one typed module:
 
-- **`src/data/nepket.ts`** — navigation, hero, contact details, services, sample work concepts,
+- **`src/data/jepket.ts`** — navigation, hero, contact details, services, sample work concepts,
   process steps, principles, and the starter legal copy.
-- **`src/types/nepket.ts`** — shapes for that content.
+- **`src/types/jepket.ts`** — shapes for that content.
 
 Other places to edit:
 
@@ -52,7 +52,7 @@ Other places to edit:
 
 ### Placeholders to replace before launch
 
-1. **Contact email** — `hello@nepket.example` in `src/data/nepket.ts` is a reserved demo address.
+1. **Contact email** — `hello@jepket.example` in `src/data/jepket.ts` is a reserved demo address.
    It is wired into the visible address and prefilled `mailto:` links. Replace it with the real
    inbox and update `emailNote`. The footer currently labels it “Demo inbox — replace before
    launch.”

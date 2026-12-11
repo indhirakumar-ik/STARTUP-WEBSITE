@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import ProcessVisual from './ProcessVisual'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'

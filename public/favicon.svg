@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="nepket-mark" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+    <linearGradient id="jepket-mark" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
       <stop stop-color="#5B9CFF" />
       <stop offset="0.55" stop-color="#9B7BFF" />
       <stop offset="1" stop-color="#C48CFF" />
@@ -9,9 +9,9 @@
   <rect width="64" height="64" rx="16" fill="#05070F" />
   <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" />
   <path
-    d="M18 46V18l28 28V18"
+    d="M18 18h28v16c0 8-6 12-14 12-8 0-13-4-14-10"
     fill="none"
-    stroke="url(#nepket-mark)"
+    stroke="url(#jepket-mark)"
     stroke-width="6"
     stroke-linecap="round"
     stroke-linejoin="round"

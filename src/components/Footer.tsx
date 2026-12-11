@@ -1,4 +1,4 @@
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import { mailtoHref, withBase } from '../lib/paths'
 import BrandMark from './BrandMark'
 
@@ -10,9 +10,9 @@ export default function Footer() {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <a className="brand" href="#top" aria-label="NEPKET, back to top">
+            <a className="brand" href="#top" aria-label="JEPKET, back to top">
               <BrandMark className="brand-mark" />
-              <span className="brand-name">NEPKET</span>
+              <span className="brand-name">JEPKET</span>
             </a>
             <p>
               A software studio designing and building websites, applications, and SaaS products —
@@ -42,7 +42,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {year} NEPKET. All rights reserved.</p>
+          <p>© {year} JEPKET. All rights reserved.</p>
           <p className="footer-note">Sample concepts are illustrative, not client work.</p>
           <div className="footer-legal">
             <a href={withBase('privacy.html')}>Privacy</a>

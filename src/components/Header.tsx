@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import { useScrollProgress } from '../hooks/useScrollProgress'
 import BrandMark from './BrandMark'
 
@@ -77,9 +77,9 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <a className="brand" href="#top" aria-label="NEPKET, back to top">
+        <a className="brand" href="#top" aria-label="JEPKET, back to top">
           <BrandMark className="brand-mark" />
-          <span className="brand-name">NEPKET</span>
+          <span className="brand-name">JEPKET</span>
         </a>
 
         <nav className="desktop-nav" aria-label="Primary">

@@ -14,7 +14,7 @@ export default function BrandMark({ className = '' }: BrandMarkProps) {
     >
       <rect width="40" height="40" rx="12" fill="#0B1424" stroke="rgba(255,255,255,0.16)" />
       <path
-        d="M12 28V12l16 16V12"
+        d="M12 12h16v10c0 4-3 6-8 6-4 0-7-2-8-5"
         fill="none"
         stroke="url(#brand-gradient)"
         strokeWidth="3"

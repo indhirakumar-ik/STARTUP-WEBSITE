@@ -1,4 +1,4 @@
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import { withBase } from '../lib/paths'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
@@ -46,7 +46,7 @@ export default function Services() {
                   <a
                     className="service-card__link"
                     href="#contact"
-                    aria-label={`Discuss ${service.title} with NEPKET`}
+                    aria-label={`Discuss ${service.title} with JEPKET`}
                   >
                     Discuss this service
                     <span aria-hidden="true">↗</span>

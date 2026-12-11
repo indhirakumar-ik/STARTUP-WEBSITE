@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { site } from '../data/nepket'
+import { site } from '../data/jepket'
 import { useHeroParallax } from '../hooks/useHeroParallax'
 import { withBase } from '../lib/paths'
 import HeroVisual from './HeroVisual'
@@ -61,7 +61,7 @@ export default function Hero() {
 
           <p className="hero__supporting">{site.supporting}</p>
 
-          <ul className="hero__capabilities" aria-label="NEPKET capabilities">
+          <ul className="hero__capabilities" aria-label="JEPKET capabilities">
             {site.capabilities.map((capability) => (
               <li key={capability}>{capability}</li>
             ))}

@@ -1,5 +1,5 @@
 import BrandMark from '../components/BrandMark'
-import { legalContent } from '../data/nepket'
+import { legalContent } from '../data/jepket'
 import { withBase } from '../lib/paths'
 
 export default function LegalPage() {
@@ -11,9 +11,9 @@ export default function LegalPage() {
     <div className="legal">
       <header className="legal-header">
         <div className="container legal-header__inner">
-          <a className="brand" href={withBase('')} aria-label="NEPKET, back to the website">
+          <a className="brand" href={withBase('')} aria-label="JEPKET, back to the website">
             <BrandMark className="brand-mark" />
-            <span className="brand-name">NEPKET</span>
+            <span className="brand-name">JEPKET</span>
           </a>
           <a className="legal-header__back" href={withBase('')}>
             <span aria-hidden="true">←</span> Back to site
@@ -23,7 +23,7 @@ export default function LegalPage() {
 
       <main className="legal-main container">
         <a className="legal-back" href={withBase('')}>
-          <span aria-hidden="true">←</span> Back to NEPKET
+          <span aria-hidden="true">←</span> Back to JEPKET
         </a>
 
         <p className="eyebrow">Legal</p>
@@ -58,7 +58,7 @@ export default function LegalPage() {
 
       <footer className="legal-footer">
         <div className="container legal-footer__inner">
-          <p>© {year} NEPKET. All rights reserved.</p>
+          <p>© {year} JEPKET. All rights reserved.</p>
           <nav aria-label="Legal">
             <a href={withBase('privacy.html')}>Privacy</a>
             <a href={withBase('terms.html')}>Terms</a>
