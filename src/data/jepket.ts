@@ -16,8 +16,8 @@ export const site = {
   summary:
     'JEPKET designs and builds websites, applications, and SaaS products — with digital marketing that helps the right people find them.',
   supporting: 'One team, from first sketch to shipped product.',
-  email: 'hello@jepket.example',
-  emailNote: 'Demo contact address. Replace it in src/data/jepket.ts.',
+  email: 'jepketprivatelimited@gmail.com',
+  emailNote: 'Address: 2nd Floor, Arjun IT Park, Arjun College of Technology,Negamam Road, Thamaraikulam, Pollachi, Coimbatore- 642109',
   emailSubject: 'Project enquiry for JEPKET',
   nav: [
     { label: 'Services', href: '#services' },
